@@ -72,3 +72,28 @@ body aside {
 * {
     font-family: Helvetica, Arial, sans-serif;
 }
+
+/* P5 Aufgabe 3.1 */
+header {
+    position: relative;
+}
+
+h1 {
+    position: absolute;
+    left: 70px;
+    margin: 0px;
+    top: 0px;
+}
+
+/* P5 Aufgabe 3.2 */
+nav {
+    position: sticky;
+    top: 1px;
+}
+
+/* P5 Aufgabe 3.3 */
+footer {
+    text-align: center;
+    position: sticky;
+    bottom: 2px;
+}
