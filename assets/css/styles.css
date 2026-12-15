@@ -17,22 +17,58 @@ h3 {
     color: rgb(220, 106, 106);
 }
 
-/* Aufgabe 2 beginnt hier */
-
-/* Frage 1 */
-nav,
-aside {
-    background-color: rgb(233, 222, 201);
-}
-
-/* Frage 2 */
+/* P5 Aufgabe 2.2 */
 nav a {
     text-decoration: none;
+    /* Aufgabe 2.2 */
+    background-color: gold;
+    margin: 2px 3px;
+    padding: 0px 6px;
 }
 
-/* Frage 3 */
+nav a:hover {
+    background-color: rgb(26, 26, 237);
+    color: white;
+    cursor: pointer;
+    font-size: 1.2em;
+}
+
 .bold,
 label,
 fieldset {
     font-weight: 900;
+}
+
+/* P5 Aufgabe 2.1 */
+body aside {
+    background-color: rgb(232, 199, 138);
+    border-radius: 10px;
+    padding: 3px;
+    padding-top: 1px;
+    border: 2px solid rgb(169, 39, 39);
+    margin-top: 1rem;
+}
+
+/* P5 Aufgabe 2.3 */
+#gewaehlteKurse {
+    border-collapse: separate;
+    border: 2px solid black;
+}
+
+#gewaehlteKurse th,
+#gewaehlteKurse td {
+    border: 2px solid rgb(129, 98, 41);
+}
+
+#gewaehlteKurse thead {
+    background-color: rgb(239, 159, 11);
+}
+
+#gewaehlteKurse tr:nth-of-type(2n) {
+    background-color: aliceblue;
+}
+
+/* Aufgabe 2.4 */
+* {
+    font-family: Helvetica, Arial, sans-serif;
 }

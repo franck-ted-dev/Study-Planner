@@ -7,6 +7,8 @@
     <title>Create a new Semester Plan – Study Planner</title>
     <link rel="icon" href="./assets/img/favicon.svg">
     <link rel="stylesheet" type="text/css" href="./assets/css/styles.css">
+    <!-- Aufgabe 1.1 -->
+    <link rel="stylesheet" type="text/css" href="./assets/css/form.css">
 </head>
 
 <body>
@@ -15,37 +17,36 @@
         <h1>Study Planner</h1>
     </header>
     <nav>
-        <a href="./index.html">List of Semester Plans</a> |
-        <a href="./plan.html">Semester Plan Details</a> |
-        <a href="./kurs.html">Course Details</a> |
+        <a href="./index.html">List of Semester Plans</a>
+        <a href="./plan.html">Semester Plan Details</a>
+        <a href="./kurs.html">Course Details</a>
         <a href="./plan-neu-schritt1.html">create a new Semester Plan</a>
     </nav>
     <main>
         <section>
             <h2>New Semester Plan's Data</h2>
             <p>Please enter following data to create a new Semester Plan</p>
-            <p><strong>Please note:</strong> Fields marked with an asterisk (<strong>*</strong>) are required.</p>
             <form action="https://edu.inf.fh-dortmund.de/planService/testCreatePlan.php" method="post">
-                <p>
-                    <label for="semPlanName">Enter the name of the new Semester Plan<span
-                            aria-hidden="true"><strong>*</strong></span>
-                    </label>
-                    <input type="text" id="semPlanName" name="name" maxlength="150" size="40" pattern="[a-zA-Z0-9\-]+"
-                        title="May only consist of one word, which may only contain
-lowercase letters, uppercase letters, digits, and hyphens ( - )" autofocus required>
-                </p>
                 <fieldset>
-                    <legend>Choose a semester</legend>
-                    <p>Semester
-                        <select name="semester">
-                            <option value="Wintersemester">Wintersemester</option>
-                            <option value="Sommersemester">Sommersemester</option>
-                        </select>
-                    </p>
+                    <legend>Basic Data</legend>
                     <p>
-                        <label for="semPlanYear">Year<span aria-hidden="true"><strong>*</strong></span></label>
-                        <input type="number" name="jahr" min="1900" max="2099" value="2026" id="semPlanYear" required>
+                        <label for="semPlanName">Name:</label>
+                        <span><input type="text" id="semPlanName" name="name" maxlength="150" size="40"
+                                pattern="[a-zA-Z0-9\-]+" title="May only consist of one word, which may only contain
+lowercase letters, uppercase letters, digits, and hyphens ( - )" autofocus required placeholder="e.g. PI-Plan"></span>
                     </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Semester</legend>
+                    <label for="semPlanSemester"></label>Semester:</label>
+                    <select name="semester" id="semPlanSemester">
+                        <option value="Wintersemester">Wintersemester</option>
+                        <option value="Sommersemester">Sommersemester</option>
+                    </select>
+                    <label for="semPlanYear">Year</label>
+                    <span>
+                        <input type="number" name="jahr" min="1900" max="2099" value="2026" id="semPlanYear" required>
+                    </span>
                 </fieldset>
                 <fieldset>
                     <legend>Courses</legend>
