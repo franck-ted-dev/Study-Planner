@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a new Semester Plan – Study Planner</title>
+    <link rel="icon" href="./img/favicon.svg">
+</head>
+
+<body>
+    <header>
+        <img src="./img/logo.svg" alt="Study Planner">
+        <h1>Study Planner</h1>
+    </header>
+    <nav>
+        <a href="./index.html">List of Semester Plans</a> |
+        <a href="./plan.html">Semester Plan Details</a> |
+        <a href="./kurs.html">Course Details</a> |
+        <a href="./plan-neu-schritt1.html">create a new Semester Plan</a>
+    </nav>
+    <main>
+        <section>
+            <h2>New Semester Plan's Data</h2>
+            <p>Please enter following data to create a new Semester Plan</p>
+            <form action="./plan-neu-schritt2.html">
+                <p>
+                    <label for="degreePro">Choose a degree program</label>
+                    <select name="degree-programm" id="degreePro" required>
+                        <option value="">Please choose a degree program</option>
+                        <option value="INPBPI">Informatik - VR Praktische Informatik (StgPO 2026)</option>
+                        <option value="INPBPI2019">Informatik - VR Praktische Informatik (StgPO 2019) </option>
+                        <option value="INPBDS">Informatik - VR Data Science (StgPO 2026) </option>
+                        <option value="INPBDS2019">Informatik - VR Data Science (StgPO 2019) </option>
+                        <option value="INPBES">Informatik - VR Eingebettete Systeme (StgPO 2026) </option>
+                        <option value="INPBTI">Informatik - VR Technische Informatik (StgPO 2019) </option>
+                        <option value="INDBST">Informatik Dual - VR Softwaretechnik (StgPO 2022) </option>
+                        <option value="INDBNS">Informatik Dual - VR Netztechnik und Systemintegration (StgPO 2022)
+                        </option>
+                        <option value="INDBDM">Informatik Dual - VR Digitalisierungsmanagement (StgPO 2022) </option>
+                        <option value="MIPB">Medizinische Informatik (StgPO 2026) </option>
+                        <option value="MIPB2019">Medizinische Informatik (StgPO 2019) </option>
+                        <option value="MIDB">Medizinische Informatik Dual (StgPO 2021) </option>
+                        <option value="WIPB">Wirtschaftsinformatik (StgPO 2018) </option>
+                    </select>
+                </p>
+                <button type="submit">Next</button>
+            </form>
+        </section>
+
+    </main>
+    <aside>
+        <h2>Latest News</h2>
+        <ul>
+            <li>11/05/2026: Next Tuesday, the "Web-Technologies" lecture will take place in Westfalenhalle 1 instead.
+            </li>
+            <li>19/10/2026: Unfortunately, "Databases 1" is cancelled this week due to illness.</li>
+
+        </ul>
+    </aside>
+    <footer>
+        <small>&copy; 2026 by WebTech Inc.</small>
+    </footer>
+</body>
+
+</html>

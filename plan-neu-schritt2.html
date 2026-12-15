@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a new Semester Plan – Study Planner</title>
+    <link rel="icon" href="./img/favicon.svg">
+</head>
+
+<body>
+    <header>
+        <img src="./img/logo.svg" alt="Study Planner">
+        <h1>Study Planner</h1>
+    </header>
+    <nav>
+        <a href="./index.html">List of Semester Plans</a> |
+        <a href="./plan.html">Semester Plan Details</a> |
+        <a href="./kurs.html">Course Details</a> |
+        <a href="./plan-neu-schritt1.html">create a new Semester Plan</a>
+    </nav>
+    <main>
+        <section>
+            <h2>New Semester Plan's Data</h2>
+            <p>Please enter following data to create a new Semester Plan</p>
+            <p><strong>Please note:</strong> Fields marked with an asterisk (<strong>*</strong>) are required.</p>
+            <form action="https://edu.inf.fh-dortmund.de/planService/testCreatePlan.php" method="post">
+                <p>
+                    <label for="semPlanName">Enter the name of the new Semester Plan<span
+                            aria-hidden="true"><strong>*</strong></span>
+                    </label>
+                    <input type="text" id="semPlanName" name="name" maxlength="150" size="40" pattern="[a-zA-Z0-9\-]+"
+                        title="May only consist of one word, which may only contain
+lowercase letters, uppercase letters, digits, and hyphens ( - )" autofocus required>
+                </p>
+                <fieldset>
+                    <legend>Choose a semester</legend>
+                    <p>Semester
+                        <select name="semester">
+                            <option value="Wintersemester">Wintersemester</option>
+                            <option value="Sommersemester">Sommersemester</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="semPlanYear">Year<span aria-hidden="true"><strong>*</strong></span></label>
+                        <input type="number" name="jahr" min="1900" max="2099" value="2026" id="semPlanYear" required>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Courses</legend>
+                    <input type="checkbox" name="kurse" value="TI">Theoretical Computer Science<br>
+                    <input type="checkbox" name="kurse" value="WebTech">Web Technologies<br>
+                    <input type="checkbox" name="kurse" value="DB1">Databases 1<br>
+                    <input type="checkbox" name="kurse" value="RuB1">Computer Architecture and Operating Systems 1<br>
+                    <input type="checkbox" name="kurse" value="SWT1">Software Engineering 1<br>
+                    <input type="checkbox" name="kurse" value="MMI">Human-Computer Interaction<br>
+                </fieldset>
+                <button type="submit">Create</button>
+            </form>
+        </section>
+    </main>
+    <aside>
+        <h2>Latest News</h2>
+        <ul>
+            <li>11/05/2026: Next Tuesday, the "Web-Technologies" lecture will take place in Westfalenhalle 1 instead.
+            </li>
+            <li>19/10/2026: Unfortunately, "Databases 1" is cancelled this week due to illness.</li>
+
+        </ul>
+    </aside>
+    <footer>
+        <small>&copy; 2026 by WebTech Inc.</small>
+    </footer>
+</body>
+
+</html>
