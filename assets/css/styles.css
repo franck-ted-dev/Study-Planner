@@ -1,0 +1,38 @@
+h1,
+h2 {
+    text-transform: uppercase;
+}
+
+h1 {
+    color: rgb(0, 157, 255);
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+h2 {
+    color: rgb(73, 172, 212)
+}
+
+h3 {
+    color: rgb(220, 106, 106);
+}
+
+/* Aufgabe 2 beginnt hier */
+
+/* Frage 1 */
+nav,
+aside {
+    background-color: rgb(233, 222, 201);
+}
+
+/* Frage 2 */
+nav a {
+    text-decoration: none;
+}
+
+/* Frage 3 */
+.bold,
+label,
+fieldset {
+    font-weight: 900;
+}
