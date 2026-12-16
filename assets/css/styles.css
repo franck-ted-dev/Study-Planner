@@ -97,3 +97,11 @@ footer {
     position: sticky;
     bottom: 2px;
 }
+
+/* P6 Aufgabe 1 */
+nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
